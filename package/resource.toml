@@ -8,10 +8,10 @@
 # (MODDING.md). If you set a higher version yourself, the next release uses yours.
 
 [resource]
-name = "my-mod"
+name = "ssx-2012-ptbr"
 version = "0.1.0"
-title = "My mod"
-authors = []
+title = "SSX 2012 PTBR"
+authors = ["LR1290"]
 description = "An example to replace: Elise's first board in neon green stripes."
 api = 1
 type = "mod"
