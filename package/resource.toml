@@ -1,7 +1,7 @@
 [resource]
 name = "lr1290-ssx-ptbr"
-version = "1.28.1"
-title = "SSX 2012 | Português Brasileiro v1.28.1 | LR1290"
+version = "1.28.2"
+title = "SSX 2012 | Português Brasileiro v1.28.2 | LR1290"
 authors = ["Projeto LR1290"]
 description = "Tradução PT-BR: menus, manobras, equipamentos e textos na neve."
 api = 1
