@@ -1,22 +1,9 @@
-# The package: what the game loads. Every key is explained on the wiki's Resource Packages page:
-# https://github.com/MnkyArts/ProjectAvalanche/wiki/Resource-Packages
-#
-# `name` is your mod's address and never changes after the first release. The Set up workflow fills in `name`,
-# `title` and `authors` from your repository when you create it from the template.
-#
-# You do not need to change `version` by hand: the Release workflow raises it and writes it here for every release
-# (MODDING.md). If you set a higher version yourself, the next release uses yours.
-
 [resource]
-name = "ssx-2012-ptbr"
-version = "0.1.0"
-title = "SSX 2012 PTBR"
-authors = ["LR1290"]
-description = "An example to replace: Elise's first board in neon green stripes."
+name = "lr1290-ssx-ptbr"
+version = "1.28.1"
+title = "SSX 2012 | Português Brasileiro v1.28.1 | LR1290"
+authors = ["Projeto LR1290"]
+description = "Tradução PT-BR: menus, manobras, equipamentos e textos na neve."
 api = 1
 type = "mod"
-priority = 0
-
-# The example: Elise's first board painted with neon stripes. Replace it with your own files.
-[override]
-"ssx:texture/character/textures/elise_board_00_diffuse" = "textures/neon_board.png"
+priority = 20

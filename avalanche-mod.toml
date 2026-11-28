@@ -1,3 +1,9 @@
 format = 1
 summary = "Community Brazilian Portuguese localization for SSX 2012 menus, gear and snowboard tricks."
 categories = ["translation", "accessibility"]
+
+[gallery]
+icon = "media/icon.png"
+images = [
+  { file = "media/screenshot.jpg", caption = "Original full PT-BR installation: translated HUD and snow projections (author screenshot)." },
+]

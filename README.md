@@ -1,15 +1,21 @@
-# SSX 2012 — Português Brasileiro
+# SSX 2012 - Português Brasileiro
 
-Community Brazilian Portuguese localization by Projeto LR1290 for Project Avalanche / SSX (2012).
+By **LR1290** · Project Avalanche / SSX (2012) · v1.28.1
 
-The native v1.28.1 package translates supported game strings. Keep the game language set to English. The separate original installer additionally patches local language databases, including projected snow text and supported DLCs; the Mod Browser does not execute that installer. Native-package parity and in-game compatibility need verification.
+![Gameplay screenshot](media/screenshot.jpg)
+
+## About
+
+Brazilian Portuguese community localization. Keep the game language set to English. This native package contains the original resource.toml and strings/en.toml only. The standalone installer also patches local language databases for projected snow text and supported DLCs; the Mod Browser does not run that installer. The screenshot shows the full installation, not a guarantee that the native package reproduces every translated element. The original standalone installer is not included in this release.
 
 ## Installation
 
-Once the release is available, download `lr1290-ssx-ptbr-1.28.1.zip` from [Releases](https://github.com/LR1290/SSX-2012-PTBR/releases) and install it in the launcher's CONTENT > Mods. Requires a compatible Project Avalanche installation and your own game data.
+Install the native ZIP from GitHub Releases using Project Avalanche’s mod manager. Requires a working Project Avalanche installation and your own game data. Do not extract files into the base game directory.
 
-## Publication status
+## Status
 
-Repository prepared; the actual package and screenshots are pending upload. The official template example is not a release of this translation.
+Native package extracted from v1.28.1. No installer or database patching scripts in the native ZIP. Full translation parity and live compatibility need verification. Live game testing and Mod Browser indexing remain unverified.
 
-Unofficial community localization, not affiliated with EA or Project Avalanche.
+## Feedback
+
+Report issues through this repository’s Issues tab. This is an unofficial community project, not affiliated with EA or the Project Avalanche team.
