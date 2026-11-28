@@ -1,21 +1,15 @@
-# SSX 2012 PTBR
+# SSX 2012 — Português Brasileiro
 
-Say here what your mod does, in a few sentences, for players. This file is your mod's page on
-[projavalanche.com/mods](https://projavalanche.com/mods/): a page with about 100 words or a gallery picture also
-appears in search engines.
+Community Brazilian Portuguese localization by Projeto LR1290 for Project Avalanche / SSX (2012).
 
-Right now it holds the template's example: Elise's first board painted with neon green stripes.
+The native v1.28.1 package translates supported game strings. Keep the game language set to English. The separate original installer additionally patches local language databases, including projected snow text and supported DLCs; the Mod Browser does not execute that installer. Native-package parity and in-game compatibility need verification.
 
-## Install
+## Installation
 
-1. Download `ssx-2012-ptbr-<version>.zip` from the [latest release](https://github.com/LR1290/SSX-2012-PTBR/releases/latest).
-2. In the Project Avalanche launcher, open **CONTENT**, then **Mods**, and choose **Install .zip…**.
-3. Start the game. The mod is switched on and loads at the start.
+Once the release is available, download `lr1290-ssx-ptbr-1.28.1.zip` from [Releases](https://github.com/LR1290/SSX-2012-PTBR/releases) and install it in the launcher's CONTENT > Mods. Requires a compatible Project Avalanche installation and your own game data.
 
-## What it changes
+## Publication status
 
-- Replaces the texture of Elise's first board.
+Repository prepared; the actual package and screenshots are pending upload. The official template example is not a release of this translation.
 
-## Licence
-
-MIT, see [LICENSE](LICENSE). Questions and bugs: [open an issue](https://github.com/LR1290/SSX-2012-PTBR/issues).
+Unofficial community localization, not affiliated with EA or Project Avalanche.
